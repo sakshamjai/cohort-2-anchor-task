@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(186, 186, 172);
+    anchor-name: --hovered
+}
+.box{
+    height: 100px;
+    width: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.box1:hover{
+    anchor-name: --hovered;
+}
+.box2:hover{
+    anchor-name: --hovered;
+}
+.box3:hover{
+    anchor-name: --hovered;
+}
+.anchor{
+    height: anchor-size(height);
+    width: anchor-size(width);
+    position: absolute;
+    position-anchor: --hovered;
+    top: anchor(top);
+    left: anchor(left);
+    background-color: skyblue;
+    mix-blend-mode: difference;
+    transition: all linear 0.3s;
+    pointer-events: none;
+}
